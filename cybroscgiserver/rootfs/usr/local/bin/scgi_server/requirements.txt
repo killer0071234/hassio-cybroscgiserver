@@ -1,5 +1,5 @@
 # scgi server
-watchdog==6.0.0
+watchdog==7.1.1
 WMI==1.4.9
 psutil==5.9.8
 
