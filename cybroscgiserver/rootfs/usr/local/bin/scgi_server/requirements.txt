@@ -1,7 +1,7 @@
 # scgi server
 watchdog==6.0.0
 WMI==1.4.9
-psutil==5.9.8
+psutil==7.2.2
 
 # mqtt client
 paho-mqtt==2.2.0
