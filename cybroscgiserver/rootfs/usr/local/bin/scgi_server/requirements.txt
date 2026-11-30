@@ -1,6 +1,6 @@
 # scgi server
 watchdog==6.0.0
-WMI==1.4.9
+WMI==1.5.1
 psutil==5.9.8
 
 # mqtt client
